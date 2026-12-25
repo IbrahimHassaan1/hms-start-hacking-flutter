@@ -1,0 +1,14 @@
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+
+# signing
+_signing/
+
+# HMS specific
+app/agconnect-services.json
+secrets_to_unzip_in_project_root.zip
